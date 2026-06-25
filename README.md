@@ -1,6 +1,8 @@
-# Goldman Sachs India Hackathon '26
+# Goldman Sachs India Hackathon '26 – Finalist Solutions
 
-This document outlines solutions to three competitive programming problems from GSIH'26.
+I was a Finalist in the Goldman Sachs India Hackathon '26.
+
+This repository contains my solutions to the three competitive programming problems from the hackathon. The solutions are implemented with a focus on correctness, efficiency, and clear explanation of the underlying approach.
 
 ---
 
